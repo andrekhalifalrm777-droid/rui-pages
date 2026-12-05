@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    {
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/lipsum.tar.xz",
+      "sha256": "288fc3c0a716249f54d833a5bae0cf461fe06d53ff772d41d0244b9b1eb0b809"
+    },
+    {
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/lipsum.source.tar.xz",
+      "sha256": "ab0c82d94734d81daf31fc8b015ac32dd83f4f8751ac6088fc6a465695b00d1d"
+    },
+    {
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/lipsum.doc.tar.xz",
+      "sha256": "91920ece8fcce3e1e682dfbd02a51b0a1ab939c8560c9e4f462f3b08538415aa"
+    }
+  ]
+}

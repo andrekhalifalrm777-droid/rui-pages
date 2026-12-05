@@ -1,0 +1,23 @@
+{
+  "name": "lipsum",
+  "version": "2.7",
+  "texlive": "2025",
+  "files": {
+    "tex/latex/lipsum/cicero.ltd.tex": {
+      "size": 140264,
+      "sha": "347edf9b894b79b7"
+    },
+    "tex/latex/lipsum/lipsum-cs.ltd.tex": {
+      "size": 102329,
+      "sha": "1f203c378af9f1d0"
+    },
+    "tex/latex/lipsum/lipsum.ltd.tex": {
+      "size": 95525,
+      "sha": "27c2623a2799a8b3"
+    },
+    "tex/latex/lipsum/lipsum.sty": {
+      "size": 14690,
+      "sha": "1ac9e7892621c020"
+    }
+  }
+}

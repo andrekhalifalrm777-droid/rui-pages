@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    {
+      "name": "cite.sty",
+      "target": "tex/latex/cite/cite.sty",
+      "url": "https://ctan.math.illinois.edu/macros/latex/contrib/cite/cite.sty",
+      "sha256": "56979b7c69ae65bdb52de5bcd540625cae6dd70119e767db438a4826991910ea",
+      "size": 26218
+    },
+    {
+      "name": "plain.bst",
+      "target": "bibtex/bst/base/plain.bst",
+      "url": "https://ctan.math.illinois.edu/biblio/bibtex/base/plain.bst",
+      "sha256": "19f2cf88686b86aaa8e65d5f0313a92499815761e04b42e84ea2c3dc3685ada9",
+      "size": 20613
+    }
+  ],
+  "styleDocumentation": "https://ctan.math.illinois.edu/biblio/bibtex/base/btxbst.doc"
+}

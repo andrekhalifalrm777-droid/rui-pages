@@ -1,0 +1,14 @@
+{
+  "name": "bibliography",
+  "version": "2026-12-05",
+  "files": {
+    "tex/latex/cite/cite.sty": {
+      "size": 26218,
+      "sha": "56979b7c69ae65bd"
+    },
+    "bibtex/bst/base/plain.bst": {
+      "size": 20613,
+      "sha": "19f2cf88686b86aa"
+    }
+  }
+}

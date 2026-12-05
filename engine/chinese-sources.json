@@ -1,0 +1,47 @@
+{
+  "ctex": {
+    "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/ctex.tar.xz",
+    "bytes": 130996,
+    "sha256": "d2e2d951997f1db32b01e803515987a921a6f24a6326d795c42671e6a7444ac4"
+  },
+  "luatexja": {
+    "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/luatexja.tar.xz",
+    "bytes": 197536,
+    "sha256": "9ebfdb2cbe0200b766fb37c33f7baee19d7c6bd4c50cff51618962cedbc1afa4"
+  },
+  "zhnumber": {
+    "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/zhnumber.tar.xz",
+    "bytes": 8612,
+    "sha256": "dbcc134ce2f0cb8fbe9ad512e4d3a7a897a0d78201fe7568850443a65e59f15b"
+  },
+  "fandol": {
+    "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/fandol.tar.xz",
+    "bytes": 21582588,
+    "sha256": "0b71eebb1c9b9fbd1eb4281f8af3f6c1a556a394ba2b6eae69ed9bb76c5fa56a"
+  },
+  "everysel": {
+    "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/everysel.tar.xz",
+    "bytes": 2380,
+    "sha256": "35c04613080faab79bf9776d60f0e996ff7de6e70c9ec588d6df8c0013534297"
+  },
+  "everyhook": {
+    "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/everyhook.tar.xz",
+    "bytes": 2080,
+    "sha256": "42bc819e84ad9b5c4da40590b69e35526f3b2d6acf080daff57b7f74e996f7d6"
+  },
+  "ctablestack": {
+    "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/ctablestack.tar.xz",
+    "bytes": 1112,
+    "sha256": "34943b94221ff128a8c848eb079050f10041930f96e5bfdbb4301497648e1c52"
+  },
+  "svn-prov": {
+    "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/svn-prov.tar.xz",
+    "bytes": 2420,
+    "sha256": "ec7a82fb38ff4a3f18f48c07f83271af40eba94ad795bb84f1ceb60025b07807"
+  },
+  "chinese-jfm": {
+    "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/chinese-jfm.tar.xz",
+    "bytes": 2492,
+    "sha256": "fc27ee146296b0efadd7d50c8d3087a545021f101881507f4e83008ef125047e"
+  }
+}
