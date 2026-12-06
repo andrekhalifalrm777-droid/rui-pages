@@ -6,6 +6,40 @@ Upstream source, build scripts, patches, and releases: https://github.com/jmckal
 
 The original LICENSE, NOTICE.md, and licenses directory are included. The engine loads these files from the same origin; project source is not sent to an external compilation service.
 
+## Verified source and license access (2026-12-06)
+
+The distributed upstream runtime is **mp-tikz-wasm 0.5.0**, source commit
+`d44aeeba98b0e60d13c35dfd080076e6b05c68b5`. All **3959** local files also present in the official
+0.5.0 release were SHA-256 compared and match, including all six WASM engines.
+The added bibliography, Lipsum and Chinese resources are documented separately below.
+
+- [Versioned source tree](https://github.com/jmckalex/mp-tikz-wasm/tree/d44aeeba98b0e60d13c35dfd080076e6b05c68b5)
+- [Download the original source archive from this site](sources/mp-tikz-wasm-v0.5.0-source.zip)
+- [Upstream source archive at the verified commit](https://codeload.github.com/jmckalex/mp-tikz-wasm/zip/d44aeeba98b0e60d13c35dfd080076e6b05c68b5)
+- [Build instructions](https://github.com/jmckalex/mp-tikz-wasm/blob/d44aeeba98b0e60d13c35dfd080076e6b05c68b5/README.md#building)
+- [Build scripts](https://github.com/jmckalex/mp-tikz-wasm/tree/d44aeeba98b0e60d13c35dfd080076e6b05c68b5/scripts), [Makefile](https://github.com/jmckalex/mp-tikz-wasm/blob/d44aeeba98b0e60d13c35dfd080076e6b05c68b5/Makefile), [patches](https://github.com/jmckalex/mp-tikz-wasm/tree/d44aeeba98b0e60d13c35dfd080076e6b05c68b5/patches)
+- [Pinned TeX Live source and mirrors](sources/SOURCES.lock)
+- [TeX Live 2025 engine source](https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz) (111,136,556 bytes; SHA-256 `fffdb1a3d143c177a4398a2229a40d6a88f18098e5f6dcfd57648c9f2417490f`, downloaded and verified)
+- [Emscripten 6.0.9 source](https://github.com/emscripten-core/emscripten/tree/6.0.9). Its FreeType and zlib port sources were downloaded and checked against the port recipes' SHA-512 pins; see [verification metadata](source-verification.json).
+
+The source archive includes the host C/TypeScript code, patches, build scripts,
+package lock and toolchain version. It does not itself contain the TeX Live vendor
+source: obtain that archive above (or a mirror in SOURCES.lock), then use the
+upstream extraction/build instructions. No new independent engine rebuild was
+performed for this check. The online source locations must remain available
+while these binaries are distributed; recheck them for future releases.
+
+Additional package source archives are under `sources/packages/`. The original
+CTAN/TeX Live source and documentation URLs are recorded in `source-verification.json`,
+`chinese-sources.json`, `bibliography-sources.json`, and `lipsum-sources.json`.
+Package-specific license texts and copyright notices are under `licenses/packages/`;
+engine dependency texts are under `licenses/texlive/`. Original per-file notices
+are retained. See [the site license index](../third-party-notices.html) for access.
+
+The optional Ghostscript WASM module and the optional Classico font bundle are
+not shipped by this workspace. Their references in the unmodified upstream
+NOTICE describe upstream options, not extra installed runtime modules here.
+
 ## Lipsum resources added 2026-12-05
 
 - The separate `bundles/lipsum` bundle contains the unmodified Lipsum 2.7 runtime from TeX Live 2025 final: `lipsum.sty`, `lipsum.ltd.tex`, `cicero.ltd.tex`, and `lipsum-cs.ltd.tex` (352,808 bytes combined). The engine already provides its `l3keys2e`/LaTeX3 dependencies.

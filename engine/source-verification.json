@@ -1,0 +1,240 @@
+{
+  "verifiedOn": "2026-12-06",
+  "engineVersion": "0.5.0",
+  "commit": "d44aeeba98b0e60d13c35dfd080076e6b05c68b5",
+  "releaseUrl": "https://github.com/jmckalex/mp-tikz-wasm/releases/tag/v0.5.0",
+  "releaseArchive": {
+    "name": "release.zip",
+    "url": "https://github.com/jmckalex/mp-tikz-wasm/releases/download/v0.5.0/mp-tikz-wasm-0.5.0.zip",
+    "sha256": "5be952939614d6b7fc0541055e47956ae51da301662936ab2ce23558f6d66d71",
+    "bytes": 53571784
+  },
+  "sourceArchive": {
+    "name": "source.zip",
+    "url": "https://codeload.github.com/jmckalex/mp-tikz-wasm/zip/refs/tags/v0.5.0",
+    "sha256": "7ce70d007c1a1af20720f26c4e433439570e02aebec404c64de16c5d17ecf0ac",
+    "bytes": 2840946
+  },
+  "sourceMirror": "sources/mp-tikz-wasm-v0.5.0-source.zip",
+  "verifiedReleaseFiles": 3959,
+  "allReleaseFilesMatch": true,
+  "wasmFiles": [
+    {
+      "path": "bibtex.wasm",
+      "sha256": "0f99b465fdd7bda1a353b40e78a50524a5864d5e6c6af090b510c120dd43cbd5",
+      "matchesRelease": true
+    },
+    {
+      "path": "dvisvgm.wasm",
+      "sha256": "49c7305c0af1b3f7e9e894e3802bc2d4d75e263eb3c1cd8c1f741021b12666a2",
+      "matchesRelease": true
+    },
+    {
+      "path": "luatex.wasm",
+      "sha256": "13e322ac7a0b1b8f2822d85e73f518b0ba04626e0f4a42d00dd21e5b033841a1",
+      "matchesRelease": true
+    },
+    {
+      "path": "makeindex.wasm",
+      "sha256": "f14a96e96ab93921c696fe416e73ce2d311d5de3fffebbb61a5b2b1eb0df8191",
+      "matchesRelease": true
+    },
+    {
+      "path": "mplib.wasm",
+      "sha256": "1c56b1ed9ec6a3a4a64d06b38df3eeaa84986f0c6c4b5bc99a745ab9eea51066",
+      "matchesRelease": true
+    },
+    {
+      "path": "tex.wasm",
+      "sha256": "5379c58ecb5de6d93b61784eea61723e0296ae1c58ab1edbdeea2af4f3aa9dc5",
+      "matchesRelease": true
+    }
+  ],
+  "texLiveSource": {
+    "name": "texlive-source.tar.xz",
+    "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+    "httpStatus": 200,
+    "sha256": "fffdb1a3d143c177a4398a2229a40d6a88f18098e5f6dcfd57648c9f2417490f",
+    "bytes": 111136556
+  },
+  "emscriptenVersion": "6.0.9",
+  "emscriptenSource": "https://github.com/emscripten-core/emscripten/tree/6.0.9",
+  "portSources": [
+    {
+      "name": "URW-COPYING.txt",
+      "url": "https://ctan.math.illinois.edu/fonts/urw/base35/COPYING",
+      "bytes": 17992,
+      "sha256": "32b1062f7da84967e7019d01ab805935caa7ab7321a7ced0e30ebe75e5df1670",
+      "sha512": null
+    },
+    {
+      "name": "URW-README.base35",
+      "url": "https://ctan.math.illinois.edu/fonts/urw/base35/README.base35",
+      "bytes": 4428,
+      "sha256": "0fdd5585472c8f5cd5f40ca1c7c5e9ca9b4204ffde3a757f738a27a115bb7bcf",
+      "sha512": null
+    },
+    {
+      "name": "freetype-source.zip",
+      "url": "https://codeload.github.com/freetype/freetype/zip/refs/tags/VER-2-14-3",
+      "bytes": 2976010,
+      "sha256": "3f624983444f9e9149707853a792dc5a897f3afc9f23a9b8669c03ac564779d1",
+      "sha512": "460ea4dc9cc879822556d801341a1cf3efcd57a13cd4da64169603ea98873337dd19e3c8c6d9054b27d10acbbaa8d5c59b7f560c697b98dc2640bcd88f57554a"
+    },
+    {
+      "name": "zlib-source.tar.gz",
+      "url": "https://codeload.github.com/madler/zlib/tar.gz/refs/tags/v1.3.2",
+      "bytes": 1566911,
+      "sha256": "b99a0b86c0ba9360ec7e78c4f1e43b1cbdf1e6936c8fa0f6835c0cd694a495a1",
+      "sha512": "16fea4df307a68cf0035858abe2fd550250618a97590e202037acd18a666f57afc10f8836cbbd472d54a0e76539d0e558cb26f059d53de52ff90634bbf4f47d4"
+    }
+  ],
+  "packageSources": [
+    {
+      "name": "ctex.doc.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/ctex.doc.tar.xz",
+      "httpStatus": 200,
+      "sha256": "7102c3d85e8b9269d6643f38c5019e43d5e40667f104dbcc08fd03f2dcdad1bc",
+      "bytes": 1143640
+    },
+    {
+      "name": "ctex.source.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/ctex.source.tar.xz",
+      "httpStatus": 200,
+      "sha256": "6bd89a095ab9c83cfa19d4dc505a1b218926d365cdfaf604c8bd8b2de6c56c36",
+      "bytes": 89524
+    },
+    {
+      "name": "luatexja.doc.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/luatexja.doc.tar.xz",
+      "httpStatus": 200,
+      "sha256": "889a32068d2ce440ef860683d87df59cb233759adfa1f526e6dac1c1a504c2d7",
+      "bytes": 3448656
+    },
+    {
+      "name": "luatexja.source.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/luatexja.source.tar.xz",
+      "httpStatus": 200,
+      "sha256": "9b99130d38485b416aea17ffb250f24cb7a3fe9e240ce02e70e2edae69dd0c7e",
+      "bytes": 84276
+    },
+    {
+      "name": "zhnumber.doc.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/zhnumber.doc.tar.xz",
+      "httpStatus": 200,
+      "sha256": "0467850ef4369d75df5fcd688051822030131335cdabf1a3ba33ed44e433d1fd",
+      "bytes": 293940
+    },
+    {
+      "name": "zhnumber.source.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/zhnumber.source.tar.xz",
+      "httpStatus": 200,
+      "sha256": "bb18626e202060f378519f53c95b47985f37807e57dd394f653c257ee8e34fac",
+      "bytes": 14440
+    },
+    {
+      "name": "fandol.doc.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/fandol.doc.tar.xz",
+      "httpStatus": 200,
+      "sha256": "bc612f810ba56397700b678adecd43613f35a6fce9f4204c3357b874709843d0",
+      "bytes": 12168
+    },
+    {
+      "name": "everysel.doc.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/everysel.doc.tar.xz",
+      "httpStatus": 200,
+      "sha256": "39a621ecf0f4c703f8e83fbce9d83c37a39f347a9f86bc4fdea6acdf9f866a02",
+      "bytes": 442272
+    },
+    {
+      "name": "everysel.source.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/everysel.source.tar.xz",
+      "httpStatus": 200,
+      "sha256": "853044e7cdb447ebdf2e2cc95d95b8bc7b53e7f4b2315ed48e547dae6f3bfb35",
+      "bytes": 5580
+    },
+    {
+      "name": "everyhook.doc.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/everyhook.doc.tar.xz",
+      "httpStatus": 200,
+      "sha256": "ed17678607e927a9fa94a4f004d5278429f7f2b1206d588d8388fab237e55b71",
+      "bytes": 116288
+    },
+    {
+      "name": "everyhook.source.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/everyhook.source.tar.xz",
+      "httpStatus": 200,
+      "sha256": "af98c02171a06184de8fa9dd275b174e76d9336b3d370b6d94bea9a910486a7f",
+      "bytes": 7344
+    },
+    {
+      "name": "ctablestack.doc.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/ctablestack.doc.tar.xz",
+      "httpStatus": 200,
+      "sha256": "4b57aca955750f9e97de7e4c1159a53a8d2a791946b3a3c56e58eee4f2b55d4a",
+      "bytes": 151908
+    },
+    {
+      "name": "ctablestack.source.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/ctablestack.source.tar.xz",
+      "httpStatus": 200,
+      "sha256": "f1f7084480f566c0052a936b670ea3cc27f16aae213a1775221a9ca9c5307bfb",
+      "bytes": 2524
+    },
+    {
+      "name": "svn-prov.doc.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/svn-prov.doc.tar.xz",
+      "httpStatus": 200,
+      "sha256": "6f77203d122c3c833400544fc79e5930fe3916f263f667367f1278ffadec9fbd",
+      "bytes": 242148
+    },
+    {
+      "name": "svn-prov.source.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/svn-prov.source.tar.xz",
+      "httpStatus": 200,
+      "sha256": "bbe53d8dd778b44c0a4c9b831feda06caf356f5a612ead11b3da2457b3b0a313",
+      "bytes": 10000
+    },
+    {
+      "name": "chinese-jfm.doc.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/chinese-jfm.doc.tar.xz",
+      "httpStatus": 200,
+      "sha256": "d5aa369c0553c3120893b930a8086a21da93a44d49d2c34ad64cabc8ab0d6fe1",
+      "bytes": 116496
+    },
+    {
+      "name": "cm.doc.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/cm.doc.tar.xz",
+      "httpStatus": 200,
+      "sha256": "ada5920f0d16ea3fb6b523decb0447564c4537b2b770a9bdbb837b3ec68a3992",
+      "bytes": 2500
+    },
+    {
+      "name": "amsfonts.doc.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/amsfonts.doc.tar.xz",
+      "httpStatus": 200,
+      "sha256": "96b060f3a095e6bfa282af8cea38a008ad937a4e928700117cbd76c622baa8d4",
+      "bytes": 1162536
+    },
+    {
+      "name": "lm.doc.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/lm.doc.tar.xz",
+      "httpStatus": 200,
+      "sha256": "0ca16f02f2987275cf87c4464453753217c06ea0120b510d4a920113be9d04a3",
+      "bytes": 2511620
+    },
+    {
+      "name": "psnfss.doc.tar.xz",
+      "url": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/psnfss.doc.tar.xz",
+      "sha256": "d4a3a1d794c378ad72378096b9c3da945fd9c12eb45345b1a03e577bb7834134",
+      "bytes": 260864
+    },
+    {
+      "name": "LPPL-1.3c.txt",
+      "url": "https://www.latex-project.org/lppl/lppl-1-3c.txt",
+      "sha256": "c1ae6e179a6d28bbd5c483fbacc744acc75e922d598281dc3390aab26126e163",
+      "bytes": 19036
+    }
+  ],
+  "scope": "Release binary/source mapping and source availability verified; no independent rebuild or legal certification. Macro/package licenses remain component-specific."
+}

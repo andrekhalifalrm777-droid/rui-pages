@@ -1,0 +1,25 @@
+Workspace - Third-party notices
+Checked: 2026-12-06
+
+This distribution includes Vue 3.5.45 (MIT) and a Vite 8.3.8 modulepreload helper (MIT).
+Their unmodified copyright and license texts are in licenses/vue-MIT.txt and licenses/vite-MIT.txt.
+
+Compiler: mp-tikz-wasm 0.5.0, J. McKenzie Alexander and its upstream contributors.
+The project glue and mplib.wasm are LGPL-3.0-or-later. Other engines, macro packages and fonts keep their own licenses.
+See engine/NOTICE.md, engine/LICENSE, engine/licenses/ and engine/SOURCE.md.
+Corresponding upstream source commit: d44aeeba98b0e60d13c35dfd080076e6b05c68b5
+Source archive: engine/sources/mp-tikz-wasm-v0.5.0-source.zip
+Pinned TeX Live source: https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz
+Build scripts and patches: https://github.com/jmckalex/mp-tikz-wasm/tree/d44aeeba98b0e60d13c35dfd080076e6b05c68b5
+
+Contains software developed by the FreeType Project (https://www.freetype.org).
+Emscripten runtime: MIT / University of Illinois-NCSA; zlib: zlib license.
+LuaTeX-ja: modified BSD. Chinese JFM: MIT. Fandol: GPL with font embedding exception.
+Latin Modern: GUST Font License. AMS font files: see their OFL and package notices.
+URW Base35: see engine/licenses/URW-COPYING.txt and URW-README.base35.
+LaTeX and many macro packages: LPPL; cite and BibTeX styles retain their own original permission notices.
+
+Original notice index: licenses/components.json
+Version/source hash verification: engine/source-verification.json
+These notices apply to the named third-party components; they are not a blanket license grant for independently authored Workspace code.
+This list is a technical distribution record, not a legal opinion or GitHub approval.

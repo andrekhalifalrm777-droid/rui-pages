@@ -1,0 +1,397 @@
+{
+  "checkedOn": "2026-12-06",
+  "frontend": [
+    {
+      "name": "vue",
+      "version": "3.5.45",
+      "license": "MIT",
+      "notice": "licenses/vue-MIT.txt"
+    },
+    {
+      "name": "@vue/shared",
+      "version": "3.5.45",
+      "license": "MIT",
+      "notice": "licenses/vue-MIT.txt"
+    },
+    {
+      "name": "@vue/reactivity",
+      "version": "3.5.45",
+      "license": "MIT",
+      "notice": "licenses/vue-MIT.txt"
+    },
+    {
+      "name": "@vue/runtime-core",
+      "version": "3.5.45",
+      "license": "MIT",
+      "notice": "licenses/vue-MIT.txt"
+    },
+    {
+      "name": "@vue/runtime-dom",
+      "version": "3.5.45",
+      "license": "MIT",
+      "notice": "licenses/vue-MIT.txt"
+    },
+    {
+      "name": "Vite modulepreload helper",
+      "version": "8.3.8",
+      "license": "MIT",
+      "notice": "licenses/vite-MIT.txt"
+    }
+  ],
+  "engineNotices": [
+    {
+      "package": "ctex",
+      "file": "engine/licenses/packages/ctex/README.md",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/ctex.doc.tar.xz",
+      "sourcePath": "doc/latex/ctex/README.md"
+    },
+    {
+      "package": "luatexja",
+      "file": "engine/licenses/packages/luatexja/COPYING",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/luatexja.doc.tar.xz",
+      "sourcePath": "doc/luatex/luatexja/COPYING"
+    },
+    {
+      "package": "luatexja",
+      "file": "engine/licenses/packages/luatexja/README",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/luatexja.doc.tar.xz",
+      "sourcePath": "doc/luatex/luatexja/README"
+    },
+    {
+      "package": "zhnumber",
+      "file": "engine/licenses/packages/zhnumber/README.md",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/zhnumber.doc.tar.xz",
+      "sourcePath": "doc/latex/zhnumber/README.md"
+    },
+    {
+      "package": "fandol",
+      "file": "engine/licenses/packages/fandol/COPYING",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/fandol.doc.tar.xz",
+      "sourcePath": "doc/fonts/fandol/COPYING"
+    },
+    {
+      "package": "fandol",
+      "file": "engine/licenses/packages/fandol/README",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/fandol.doc.tar.xz",
+      "sourcePath": "doc/fonts/fandol/README"
+    },
+    {
+      "package": "everysel",
+      "file": "engine/licenses/packages/everysel/README.md",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/everysel.doc.tar.xz",
+      "sourcePath": "doc/latex/everysel/README.md"
+    },
+    {
+      "package": "everyhook",
+      "file": "engine/licenses/packages/everyhook/README",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/everyhook.doc.tar.xz",
+      "sourcePath": "doc/latex/everyhook/README"
+    },
+    {
+      "package": "ctablestack",
+      "file": "engine/licenses/packages/ctablestack/README.md",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/ctablestack.doc.tar.xz",
+      "sourcePath": "doc/luatex/ctablestack/README.md"
+    },
+    {
+      "package": "chinese-jfm",
+      "file": "engine/licenses/packages/chinese-jfm/LICENSE",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/chinese-jfm.doc.tar.xz",
+      "sourcePath": "doc/luatex/chinese-jfm/LICENSE"
+    },
+    {
+      "package": "chinese-jfm",
+      "file": "engine/licenses/packages/chinese-jfm/README.md",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/chinese-jfm.doc.tar.xz",
+      "sourcePath": "doc/luatex/chinese-jfm/README.md"
+    },
+    {
+      "package": "cm",
+      "file": "engine/licenses/packages/cm/README",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/cm.doc.tar.xz",
+      "sourcePath": "doc/fonts/cm/README"
+    },
+    {
+      "package": "cm",
+      "file": "engine/licenses/packages/cm/README-cmps.txt",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/cm.doc.tar.xz",
+      "sourcePath": "doc/fonts/cm/README-cmps.txt"
+    },
+    {
+      "package": "amsfonts",
+      "file": "engine/licenses/packages/amsfonts/OFL-FAQ.txt",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/amsfonts.doc.tar.xz",
+      "sourcePath": "doc/fonts/amsfonts/OFL-FAQ.txt"
+    },
+    {
+      "package": "amsfonts",
+      "file": "engine/licenses/packages/amsfonts/OFL.txt",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/amsfonts.doc.tar.xz",
+      "sourcePath": "doc/fonts/amsfonts/OFL.txt"
+    },
+    {
+      "package": "amsfonts",
+      "file": "engine/licenses/packages/amsfonts/README",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/amsfonts.doc.tar.xz",
+      "sourcePath": "doc/fonts/amsfonts/README"
+    },
+    {
+      "package": "lm",
+      "file": "engine/licenses/packages/lm/GUST-FONT-LICENSE.TXT",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/lm.doc.tar.xz",
+      "sourcePath": "doc/fonts/lm/GUST-FONT-LICENSE.TXT"
+    },
+    {
+      "package": "lm",
+      "file": "engine/licenses/packages/lm/README-Latin-Modern.TXT",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/lm.doc.tar.xz",
+      "sourcePath": "doc/fonts/lm/README-Latin-Modern.TXT"
+    },
+    {
+      "package": "psnfss",
+      "file": "engine/licenses/packages/psnfss/README",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/psnfss.doc.tar.xz",
+      "sourcePath": "doc/latex/psnfss/README"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/libs/libpng/libpng-src/LICENSE",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/libs/libpng/libpng-src/LICENSE"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/libs/libpng/libpng-src/ci/LICENSE_MIT.txt",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/libs/libpng/libpng-src/ci/LICENSE_MIT.txt"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/libs/libpng/libpng-src/contrib/gregbook/COPYING",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/libs/libpng/libpng-src/contrib/gregbook/COPYING"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/libs/libpng/libpng-src/contrib/gregbook/LICENSE",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/libs/libpng/libpng-src/contrib/gregbook/LICENSE"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/libs/libpng/libpng-src/contrib/pngminus/LICENSE.txt",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/libs/libpng/libpng-src/contrib/pngminus/LICENSE.txt"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/libs/libpng/libpng-src/contrib/pngexif/LICENSE_MIT.txt",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/libs/libpng/libpng-src/contrib/pngexif/LICENSE_MIT.txt"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/libs/potrace/potrace-src/COPYING",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/libs/potrace/potrace-src/COPYING"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/libs/xpdf/xpdf-src/COPYING",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/libs/xpdf/xpdf-src/COPYING"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/libs/xpdf/xpdf-src/COPYING3",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/libs/xpdf/xpdf-src/COPYING3"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/libs/zlib/zlib-src/LICENSE",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/libs/zlib/zlib-src/LICENSE"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/libs/zlib/zlib-src/contrib/dotzlib/LICENSE_1_0.txt",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/libs/zlib/zlib-src/contrib/dotzlib/LICENSE_1_0.txt"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/libs/zziplib/zziplib-src/COPYING.LIB",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/libs/zziplib/zziplib-src/COPYING.LIB"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/libs/zziplib/zziplib-src/docs/COPYING.LIB",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/libs/zziplib/zziplib-src/docs/COPYING.LIB"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/libs/zziplib/zziplib-src/docs/COPYING.MPL",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/libs/zziplib/zziplib-src/docs/COPYING.MPL"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/libs/zziplib/zziplib-src/docs/COPYING.ZLIB",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/libs/zziplib/zziplib-src/docs/COPYING.ZLIB"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/libs/zziplib/zziplib-src/docs/copying.htm",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/libs/zziplib/zziplib-src/docs/copying.htm"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/dvisvgm/dvisvgm-src/COPYING",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/dvisvgm/dvisvgm-src/COPYING"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/dvisvgm/dvisvgm-src/libs/boost/LICENSE.txt",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/dvisvgm/dvisvgm-src/libs/boost/LICENSE.txt"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/dvisvgm/dvisvgm-src/libs/brotli/LICENSE",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/dvisvgm/dvisvgm-src/libs/brotli/LICENSE"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/dvisvgm/dvisvgm-src/libs/clipper/License.txt",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/dvisvgm/dvisvgm-src/libs/clipper/License.txt"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/dvisvgm/dvisvgm-src/libs/variant/LICENSE.md",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/dvisvgm/dvisvgm-src/libs/variant/LICENSE.md"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/dvisvgm/dvisvgm-src/libs/woff2/LICENSE",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/dvisvgm/dvisvgm-src/libs/woff2/LICENSE"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/dvisvgm/dvisvgm-src/tests/gtest/LICENSE",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/dvisvgm/dvisvgm-src/tests/gtest/LICENSE"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/kpathsea/COPYING.LESSERv2",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/kpathsea/COPYING.LESSERv2"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/makeindexk/COPYING",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/makeindexk/COPYING"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/web2c/euptexdir/COPYRIGHT",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/web2c/euptexdir/COPYRIGHT"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/web2c/luatexdir/luaffi/LICENSE",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/web2c/luatexdir/luaffi/LICENSE"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/web2c/luatexdir/luafilesystem/doc/us/license.html",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/web2c/luatexdir/luafilesystem/doc/us/license.html"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/web2c/luatexdir/luafilesystem/LICENSE",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/web2c/luatexdir/luafilesystem/LICENSE"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/web2c/luatexdir/luafontloader/fontforge/LICENSE",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/web2c/luatexdir/luafontloader/fontforge/LICENSE"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/web2c/luatexdir/luaharfbuzz/LICENSE",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/web2c/luatexdir/luaharfbuzz/LICENSE"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/web2c/luatexdir/luasocket/LICENSE",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/web2c/luatexdir/luasocket/LICENSE"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/web2c/luatexdir/luazip/doc/us/license.html",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/web2c/luatexdir/luazip/doc/us/license.html"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/web2c/pdftexdir/COPYINGv2",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/web2c/pdftexdir/COPYINGv2"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/web2c/pdftexdir/regex/COPYING.LIB",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/web2c/pdftexdir/regex/COPYING.LIB"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/web2c/ptexdir/COPYRIGHT",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/web2c/ptexdir/COPYRIGHT"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/web2c/ptexdir/COPYRIGHT.jis",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/web2c/ptexdir/COPYRIGHT.jis"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/web2c/uptexdir/COPYRIGHT",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/web2c/uptexdir/COPYRIGHT"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/web2c/uptexdir/COPYRIGHT.ja",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/web2c/uptexdir/COPYRIGHT.ja"
+    },
+    {
+      "package": "TeX Live engine dependency",
+      "file": "engine/licenses/texlive/texk/web2c/xetexdir/COPYING",
+      "sourceArchive": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/texlive-20250308-source.tar.xz",
+      "sourcePath": "texlive-20250308-source/texk/web2c/xetexdir/COPYING"
+    }
+  ]
+}
